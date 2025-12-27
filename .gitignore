@@ -1,0 +1,14 @@
+node_modules
+dist
+keys/
+*.pem
+*.p12
+.env
+.vscode/
+infra/keys/
+infra/.terraform/
+terraform.tfstate
+terraform.tfstate.backup
+.terraform/
+.terraform.lock.hcl
+.firebase/
